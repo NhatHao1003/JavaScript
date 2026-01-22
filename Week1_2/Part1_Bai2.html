@@ -17,7 +17,7 @@
 
     <button id="btnCalculate">Calculate</button>
 <script>
-document.getElementById("btnCalculate").addEventListener("click", function () {
+    document.getElementById("btnCalculate").addEventListener("click", function () {
     const johnMass = Number(document.getElementById("jmass").value);
     const johnHeight = Number(document.getElementById("jheight").value);
     const markMass = Number(document.getElementById("mmass").value);
@@ -28,11 +28,11 @@ document.getElementById("btnCalculate").addEventListener("click", function () {
 
     if (markBMI > johnBMI) {
         console.log(
-            `Mark's BMI (${markBMI.toFixed(1)}) is higher than John's (${johnBMI.toFixed(1)})!`
+            `Mark's BMI (${markBMI.toFixed(1)}) is higher than John's (${johnBMI.toFixed(2)})!`
         );
     } else {
         console.log(
-            `John's BMI (${johnBMI.toFixed(1)}) is higher than Mark's (${markBMI.toFixed(1)})!`
+            `John's BMI (${johnBMI.toFixed(1)}) is higher than Mark's (${markBMI.toFixed(2)})!`
         );
     }
 });
