@@ -114,7 +114,7 @@
             var message = document.getElementById("message")
             var number = Number(document.getElementById("number").value)
             if (score == 0){
-                restoreGame()
+                document.getElementById("message").textContent = "Quá non"
                 return
             }
             if ( number < secrecNumber){
